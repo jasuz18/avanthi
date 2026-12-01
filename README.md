@@ -1,5 +1,11 @@
 # 🎓 Avanthi Polytechnic College — Smart Campus Lost & Found Portal
 
+🌐 **Live Website:** [https://jasuz18.github.io/avanthi/](https://jasuz18.github.io/avanthi/)
+
+A centralized, role-based web portal built for **Avanthi Polytechnic College (Bhogapuram)** to digitize campus lost-and-found reporting, track live item recovery status, and automate student notifications via WhatsApp and Google Sheets.
+
+---
+
 A centralized, role-based web portal built for **Avanthi Polytechnic College (Bhogapuram)** to digitize campus lost-and-found reporting, track live item recovery status, and automate student notifications via WhatsApp and Google Sheets.
 
 ---
